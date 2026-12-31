@@ -1,3 +1,5 @@
+![Aman Mohammed — developer workspace](./my.png)
+
 <!-- # HEY GUYS -->
 
 Builder, developer, and someone exploring business through code.
