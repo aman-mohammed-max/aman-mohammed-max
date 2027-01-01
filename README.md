@@ -7,6 +7,11 @@ Builder, developer, and someone exploring business through code.
 I like building useful things, experimenting fast, and learning by shipping.  
 Most of my work is around web products, AI ideas, APIs, and clean developer-focused experiences.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./focus-terminal.svg" />
+  <img src="./focus-terminal.svg" alt="Terminal-style JavaScript snippet: building web products, AI tools, and APIs; workflow is build, debug, learn, ship." width="900" />
+</picture>
+
 ---
 
 ## Tech I use

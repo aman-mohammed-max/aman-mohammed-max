@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="245" viewBox="0 0 900 245" role="img" aria-labelledby="title desc">
+  <title id="title">Aman's developer focus</title>
+  <desc id="desc">A terminal-style JavaScript snippet showing web products, AI tools, APIs, and a build-debug-learn-ship workflow.</desc>
+  <rect x="1" y="1" width="898" height="243" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2" />
+  <path d="M1 17a16 16 0 0 1 16-16h866a16 16 0 0 1 16 16v34H1z" fill="#161b22" />
+  <circle cx="25" cy="26" r="6" fill="#ff5f57" />
+  <circle cx="47" cy="26" r="6" fill="#febc2e" />
+  <circle cx="69" cy="26" r="6" fill="#28c840" />
+  <text x="450" y="31" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="14">aman — focus.js</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="19">
+    <text x="30" y="91" fill="#8b949e">const</text>
+    <text x="93" y="91" fill="#79c0ff">focus</text>
+    <text x="157" y="91" fill="#c9d1d9">= {</text>
+
+    <text x="54" y="130" fill="#79c0ff">building:</text>
+    <text x="171" y="130" fill="#a5d6ff">["web products", "AI tools", "APIs"],</text>
+
+    <text x="54" y="169" fill="#79c0ff">workflow:</text>
+    <text x="171" y="169" fill="#a5d6ff">"build → debug → learn → ship"</text>
+
+    <text x="30" y="208" fill="#c9d1d9">};</text>
+  </g>
+</svg>
