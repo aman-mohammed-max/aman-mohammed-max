@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+  <title id="title">Tools Aman works with</title>
+  <desc id="desc">JavaScript, TypeScript, React, Next.js, Astro, Node.js, Express, and MongoDB.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2b" />
+      <stop offset="1" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="250" rx="20" fill="url(#panel)" stroke="#303b49" stroke-width="2" />
+  <g font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="19" font-weight="600" letter-spacing=".3">
+    <g transform="translate(28 28)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#f7df1e" />
+      <text x="43" y="48" text-anchor="middle" fill="#111111" font-size="14">JS</text>
+      <text x="78" y="48" fill="#e6edf3">JavaScript</text>
+    </g>
+    <g transform="translate(311 28)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#3178c6" />
+      <text x="43" y="48" text-anchor="middle" fill="#ffffff" font-size="14">TS</text>
+      <text x="78" y="48" fill="#e6edf3">TypeScript</text>
+    </g>
+    <g transform="translate(594 28)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#123f4a" stroke="#61dafb" stroke-width="2" />
+      <text x="43" y="48" text-anchor="middle" fill="#61dafb" font-size="14">R</text>
+      <text x="78" y="48" fill="#e6edf3">React</text>
+    </g>
+    <g transform="translate(877 28)">
+      <rect width="295" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#e6edf3" />
+      <text x="43" y="48" text-anchor="middle" fill="#111111" font-size="14">N</text>
+      <text x="78" y="48" fill="#e6edf3">Next.js</text>
+    </g>
+    <g transform="translate(28 130)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#2b1e3f" />
+      <text x="43" y="48" text-anchor="middle" fill="#bc52ee" font-size="14">A</text>
+      <text x="78" y="48" fill="#e6edf3">Astro</text>
+    </g>
+    <g transform="translate(311 130)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#173528" />
+      <text x="43" y="48" text-anchor="middle" fill="#5fa04e" font-size="14">N</text>
+      <text x="78" y="48" fill="#e6edf3">Node.js</text>
+    </g>
+    <g transform="translate(594 130)">
+      <rect width="265" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#292929" />
+      <text x="43" y="48" text-anchor="middle" fill="#e6edf3" font-size="14">Ex</text>
+      <text x="78" y="48" fill="#e6edf3">Express</text>
+    </g>
+    <g transform="translate(877 130)">
+      <rect width="295" height="82" rx="16" fill="#161b22" stroke="#303b49" />
+      <circle cx="43" cy="41" r="20" fill="#183c28" />
+      <text x="43" y="48" text-anchor="middle" fill="#47a248" font-size="14">M</text>
+      <text x="78" y="48" fill="#e6edf3">MongoDB</text>
+    </g>
+  </g>
+</svg>

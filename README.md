@@ -1,78 +1,32 @@
-<img src="./profile-banner.svg" alt="Aman Mohammed — developer workspace" width="100%" />
+<img src="./profile-banner.svg" alt="Aman Mohammed's illustrated developer workspace" width="100%" />
 
-<!-- # HEY GUYS -->
-
-<img src="./profile-intro.svg" alt="Aman Mohammed — builder and developer. Exploring business through code and building web products, APIs, and practical AI ideas. Build, debug, learn, ship." width="100%" />
+<img src="./profile-intro.svg" alt="Aman Mohammed — builder and developer exploring business through code, web products, practical AI ideas, and APIs." width="100%" />
 
 ---
 
-## Tech I use
+## What I work with
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Astro-161b22?style=for-the-badge&logo=astro&logoColor=BC52EE" />
-  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/Express-161b22?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-</p>
-<!--
----
---
-## About me
---
-- I build products, experiments, and ideas on the web.
-- I enjoy clean UI, fast workflows, and practical systems.
-- I am interested in AI tools, developer products, and startup-style execution.
-- I learn by making, testing, breaking, fixing, and shipping.
--->
-
-<!--
----
-
-## Current focus
-
-- Building real products, not just demos
-- Better UI and smoother developer experience
-- AI-powered tools and useful automation
-- Fast iteration with modern web stacks
--->
+<p>
+<img src="./tech-stack.svg" alt="Tools I work with: JavaScript, TypeScript, React, Next.js, Astro, Node.js, Express, and MongoDB." width="100%" />
 
 ---
 
-## GitHub at a glance
+## GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aman-mohammed-max&theme=github-dark-blue&hide_border=true" />
+<p>
+  <img src="https://streak-stats.demolab.com?user=aman-mohammed-max&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
 
-## Connect
+## Find me
 
-<p align="center">
-  <a href="https://amanm.space">
-    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:connect@amanm.space">
-    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-  </a>
-  <a href="https://github.com/aman-mohammed-max">
-    <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/aman-mohammed-b4001822b">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <a href="https://www.instagram.com/aman._._mohammed/">
-    <img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-  </a>
-  <a href="https://t.me/aman_mohammed">
-   <img src="https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
-  </a>
+<p>
+  <a href="https://amanm.space"><img src="https://img.shields.io/badge/Portfolio-1f2329?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:connect@amanm.space"><img src="https://img.shields.io/badge/Email-1f2329?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://linkedin.com/in/aman-mohammed-b4001822b"><img src="https://img.shields.io/badge/LinkedIn-1f2329?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/aman._._mohammed/"><img src="https://img.shields.io/badge/Instagram-1f2329?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://t.me/aman_mohammed"><img src="https://img.shields.io/badge/Telegram-1f2329?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
 </p>
-
----
 
 *Open to conversations, collaborations, and interesting ideas.*
