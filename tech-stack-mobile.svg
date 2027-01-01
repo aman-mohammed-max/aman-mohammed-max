@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="342" viewBox="0 0 360 342" role="img" aria-labelledby="title desc">
+  <title id="title">Tools Aman uses</title>
+  <desc id="desc">JavaScript, TypeScript, React, Next.js, Astro, Node.js, Express, and MongoDB.</desc>
+  <style>
+    .card { fill: transparent; stroke: #d1d9e0; }
+    .label { fill: #1f2328; }
+    .mark { fill: #0969da; }
+    .mark-bg { fill: #ddf4ff; }
+    @media (prefers-color-scheme: dark) {
+      .card { stroke: #30363d; }
+      .label { fill: #e6edf3; }
+      .mark { fill: #58a6ff; }
+      .mark-bg { fill: #1f3b5b; }
+    }
+  </style>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <g transform="translate(8 8)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">JS</text><text class="label" x="59" y="40">JavaScript</text></g>
+    <g transform="translate(184 8)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">TS</text><text class="label" x="59" y="40">TypeScript</text></g>
+    <g transform="translate(8 92)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">R</text><text class="label" x="59" y="40">React</text></g>
+    <g transform="translate(184 92)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">N</text><text class="label" x="59" y="40">Next.js</text></g>
+    <g transform="translate(8 176)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">A</text><text class="label" x="59" y="40">Astro</text></g>
+    <g transform="translate(184 176)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">N</text><text class="label" x="59" y="40">Node.js</text></g>
+    <g transform="translate(8 260)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">Ex</text><text class="label" x="59" y="40">Express</text></g>
+    <g transform="translate(184 260)"><rect class="card" width="164" height="70" rx="14" /><circle class="mark-bg" cx="34" cy="35" r="16" /><text class="mark" x="34" y="40" text-anchor="middle" font-size="11">M</text><text class="label" x="59" y="40">MongoDB</text></g>
+  </g>
+</svg>
