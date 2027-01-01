@@ -1,4 +1,4 @@
-<img src="./my-optimized.webp" alt="Aman Mohammed — developer workspace" width="100%" style="border-radius: 10%;" />
+<img src="./profile-banner.svg" alt="Aman Mohammed — developer workspace" width="100%" />
 
 <!-- # HEY GUYS -->
 
