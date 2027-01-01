@@ -7,10 +7,7 @@ Builder, developer, and someone exploring business through code.
 I like building useful things, experimenting fast, and learning by shipping.  
 Most of my work is around web products, AI ideas, APIs, and clean developer-focused experiences.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./focus-terminal.svg" />
-  <img src="./focus-terminal.svg" alt="Terminal-style JavaScript snippet: building web products, AI tools, and APIs; workflow is build, debug, learn, ship." width="900" />
-</picture>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iMjQ1IiB2aWV3Qm94PSIwIDAgOTAwIDI0NSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiPgogIDx0aXRsZSBpZD0idGl0bGUiPkFtYW4ncyBkZXZlbG9wZXIgZm9jdXM8L3RpdGxlPgogIDxkZXNjIGlkPSJkZXNjIj5BIHRlcm1pbmFsLXN0eWxlIEphdmFTY3JpcHQgc25pcHBldCBzaG93aW5nIHdlYiBwcm9kdWN0cywgQUkgdG9vbHMsIEFQSXMsIGFuZCBhIGJ1aWxkLWRlYnVnLWxlYXJuLXNoaXAgd29ya2Zsb3cuPC9kZXNjPgogIDxyZWN0IHdpZHRoPSI5MDAiIGhlaWdodD0iMjQ1IiBmaWxsPSIjMGQxMTE3IiAvPgogIDxnIGZvbnQtZmFtaWx5PSJEZWphVnUgU2FucyBNb25vLCBtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTkiPgogICAgPHRleHQgeD0iMzAiIHk9IjU2IiBmaWxsPSIjOGI5NDllIj5jb25zdDwvdGV4dD4KICAgIDx0ZXh0IHg9IjkzIiB5PSI1NiIgZmlsbD0iIzc5YzBmZiI+Zm9jdXM8L3RleHQ+CiAgICA8dGV4dCB4PSIxNTciIHk9IjU2IiBmaWxsPSIjYzlkMWQ5Ij49IHs8L3RleHQ+CgogICAgPHRleHQgeD0iNTQiIHk9IjEwNSIgZmlsbD0iIzc5YzBmZiI+YnVpbGRpbmc6PC90ZXh0PgogICAgPHRleHQgeD0iMTcxIiB5PSIxMDUiIGZpbGw9IiNhNWQ2ZmYiPlsid2ViIHByb2R1Y3RzIiwgIkFJIHRvb2xzIiwgIkFQSXMiXSw8L3RleHQ+CgogICAgPHRleHQgeD0iNTQiIHk9IjE1NCIgZmlsbD0iIzc5YzBmZiI+d29ya2Zsb3c6PC90ZXh0PgogICAgPHRleHQgeD0iMTcxIiB5PSIxNTQiIGZpbGw9IiNhNWQ2ZmYiPiJidWlsZCDihpIgZGVidWcg4oaSIGxlYXJuIOKGkiBzaGlwIjwvdGV4dD4KCiAgICA8dGV4dCB4PSIzMCIgeT0iMjAzIiBmaWxsPSIjYzlkMWQ5Ij59OzwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo=" alt="JavaScript-style focus snippet in a monospace font: building web products, AI tools, and APIs; build, debug, learn, ship." width="900" />
 
 ---
 
