@@ -6,12 +6,6 @@
     .headline { fill: #1f2328; }
     .detail { fill: #59636e; }
     .accent { fill: #0969da; }
-    @media (prefers-color-scheme: dark) {
-      .eyebrow { fill: #8b949e; }
-      .headline { fill: #e6edf3; }
-      .detail { fill: #adbac7; }
-      .accent { fill: #58a6ff; }
-    }
   </style>
   <text class="eyebrow" x="4" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing=".8">AMAN MOHAMMED  /  BUILDER + DEVELOPER</text>
   <text class="headline" x="2" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">I build web products</text>

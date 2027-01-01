@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="34" viewBox="0 0 97 34" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn</title>
+  <!-- Font Awesome Free icon: CC BY 4.0, Fonticons, Inc. See ../licenses/fontawesome-free-icons-LICENSE.txt. -->
+  <style>
+    .button { fill: #f6f8fa; stroke: #d1d9e0; }
+    .label { fill: #1f2328; }
+    .icon { fill: #57606a; }
+  </style>
+  <rect class="button" x=".5" y=".5" width="96" height="33" rx="6" />
+  <svg class="icon" x="11" y="9" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true"><path d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z" /></svg>
+  <text class="label" x="33" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">LinkedIn</text>
+</svg>
