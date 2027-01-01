@@ -445,7 +445,6 @@ def render_assets() -> None:
             (ROOT / f"profile-hero{stem}{suffix}.svg").write_text(hero(theme, mode))
             (ROOT / f"profile-stack{stem}{suffix}.svg").write_text(stack_grid(theme, mode))
             (ROOT / f"profile-stack-heading{stem}{suffix}.svg").write_text(heading(theme, "STACK", mode))
-            (ROOT / f"profile-builds-heading{stem}{suffix}.svg").write_text(heading(theme, "SELECTED BUILDS", mode))
             (ROOT / f"profile-contact-heading{stem}{suffix}.svg").write_text(heading(theme, "CONTACT", mode))
             (ROOT / f"profile-closing{stem}{suffix}.svg").write_text(closing(theme, mode))
             (ROOT / f"profile-build{stem}{suffix}.svg").write_text(build_art(theme, mode))
@@ -470,7 +469,7 @@ def render_assets() -> None:
         )
 
     # Clean up obsolete generated artwork from the previous typography concept.
-    for pattern in ("profile-wordmark*.svg", "profile-linefont-specimen*.svg"):
+    for pattern in ("profile-wordmark*.svg", "profile-linefont-specimen*.svg", "profile-builds-heading*.svg"):
         for obsolete in ROOT.glob(pattern):
             obsolete.unlink()
 
@@ -489,9 +488,7 @@ def responsive_picture(prefix: str, alt: str, asset_dir: str = ".", width: bool 
         ("tablet", "(min-width: 481px) and (max-width: 640px)"),
     ):
         sources.append(f'  <source media="(prefers-color-scheme: dark) and {media}" srcset="{path(mode, "dark")}" />')
-        sources.append(f'  <source media="(prefers-color-scheme: light) and {media}" srcset="{path(mode, "light")}" />')
     sources.append('  <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="' + path("desktop", "dark") + '" />')
-    sources.append('  <source media="(prefers-color-scheme: light) and (min-width: 641px)" srcset="' + path("desktop", "light") + '" />')
     width_attribute = ' width="100%"' if width else ""
     sources.append(f'  <img src="{path("desktop", "light")}" alt="{escape(alt, quote=True)}"{width_attribute} />')
     return "<picture>\n" + "\n".join(sources) + "\n</picture>"
@@ -515,7 +512,6 @@ def readme() -> str:
         "profile-stack",
         "STACK. CORE: JavaScript · TypeScript · MERN · Linux. BACKEND / RUNTIMES: Node.js · Express · Hono · Bun · Deno · REST APIs. WEB / PRODUCT: React · Astro · Next.js · Tailwind · HTML / CSS · Vite. MOBILE / DATA: React Native · Expo · MongoDB · SQL · Recharts. TOOLS / EXPLORING: Figma · Git / GitHub · Cloudflare · Go · Rust · AI agents · IoT.",
     ))
-    parts.append("<h2 align=\"center\">" + responsive_picture("profile-builds-heading", "SELECTED BUILDS", width=False) + "</h2>")
     cards = []
     for project in PROJECTS:
         cards.append(
