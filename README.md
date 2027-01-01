@@ -8,11 +8,13 @@ Builder and developer exploring business through code. I build web products and 
 
 ## Tools I use
 
-<p>
+<p align="center">
   <img src="./tech-icons/javascript.svg" alt="" width="18" height="18" /> JavaScript&nbsp;&nbsp;
   <img src="./tech-icons/typescript.svg" alt="" width="18" height="18" /> TypeScript&nbsp;&nbsp;
   <img src="./tech-icons/react.svg" alt="" width="18" height="18" /> React&nbsp;&nbsp;
-  <img src="./tech-icons/nextjs.svg" alt="" width="18" height="18" /> Next.js&nbsp;&nbsp;
+  <img src="./tech-icons/nextjs.svg" alt="" width="18" height="18" /> Next.js
+</p>
+<p align="center">
   <img src="./tech-icons/astro.svg" alt="" width="18" height="18" /> Astro&nbsp;&nbsp;
   <img src="./tech-icons/nodejs.svg" alt="" width="18" height="18" /> Node.js&nbsp;&nbsp;
   <img src="./tech-icons/express.svg" alt="" width="18" height="18" /> Express&nbsp;&nbsp;
