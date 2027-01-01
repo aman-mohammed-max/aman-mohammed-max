@@ -1,24 +1,23 @@
 <img src="./profile-banner.svg" alt="Aman Mohammed's illustrated developer workspace" width="100%" />
 
-## Aman Mohammed
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./profile-wordmark-mobile-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-wordmark-dark.svg" />
+  <source media="(max-width: 480px)" srcset="./profile-wordmark-mobile.svg" />
+  <img src="./profile-wordmark.svg" alt="Aman Mohammed, builder and developer." width="100%" />
+</picture>
 
-Builder and developer exploring business through code. I build web products and APIs, experiment with practical AI ideas, and learn by shipping.
+<p align="center">Builder and developer exploring business through code. I build web products and APIs, experiment with practical AI ideas, and learn by shipping.</p>
 
 ---
 
 ## Tools I use
 
 <p align="center">
-  <img src="./tech-icons/javascript.svg" alt="" width="18" height="18" /> JavaScript&nbsp;&nbsp;
-  <img src="./tech-icons/typescript.svg" alt="" width="18" height="18" /> TypeScript&nbsp;&nbsp;
-  <img src="./tech-icons/react.svg" alt="" width="18" height="18" /> React&nbsp;&nbsp;
-  <img src="./tech-icons/nextjs.svg" alt="" width="18" height="18" /> Next.js
+  <code>JavaScript</code> · <code>TypeScript</code> · <code>React</code> · <code>Next.js</code>
 </p>
 <p align="center">
-  <img src="./tech-icons/astro.svg" alt="" width="18" height="18" /> Astro&nbsp;&nbsp;
-  <img src="./tech-icons/nodejs.svg" alt="" width="18" height="18" /> Node.js&nbsp;&nbsp;
-  <img src="./tech-icons/express.svg" alt="" width="18" height="18" /> Express&nbsp;&nbsp;
-  <img src="./tech-icons/mongodb.svg" alt="" width="18" height="18" /> MongoDB
+  <code>Astro</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code>
 </p>
 
 ---
@@ -34,3 +33,8 @@ Builder and developer exploring business through code. I build web products and 
 </p>
 
 *Open to conversations and collaborations around web products, APIs, and practical AI.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-linefont-specimen-dark.svg" />
+  <img src="./profile-linefont-specimen.svg" alt="Linefont type specimen, showing digits zero through nine." width="100%" />
+</picture>
