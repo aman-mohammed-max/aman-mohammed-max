@@ -1,4 +1,4 @@
-<img src="./my.png" alt="Aman Mohammed — developer workspace" width="100%" />
+<img src="./profile-banner.svg" alt="Aman Mohammed — developer workspace" width="100%" />
 
 <!-- # HEY GUYS -->
 
