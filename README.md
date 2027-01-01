@@ -1,4 +1,4 @@
-![Aman Mohammed — developer workspace](./my.png)
+<img src="./my-optimized.webp" alt="Aman Mohammed — developer workspace" width="100%" style="border-radius: 10%;" />
 
 <!-- # HEY GUYS -->
 
