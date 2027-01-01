@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Aman Mohammed — builder and developer</title>
+  <desc id="desc">A custom profile intro describing a builder exploring business through code, building useful web products, AI ideas, and APIs, and learning by shipping.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2b" />
+      <stop offset="1" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#79c0ff" />
+      <stop offset="1" stop-color="#a5d6ff" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="388" rx="24" fill="url(#panel)" stroke="#303b49" stroke-width="2" />
+  <rect x="32" y="38" width="5" height="82" rx="2.5" fill="url(#accent)" />
+  <text x="62" y="72" fill="#8b949e" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="18" letter-spacing="2">AMAN MOHAMMED  /  BUILDER &amp; DEVELOPER</text>
+  <text x="62" y="124" fill="#f0f6fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">I build useful things and learn by shipping.</text>
+  <text x="62" y="181" fill="#b7c3d0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22">Exploring business through code — from web products and APIs</text>
+  <text x="62" y="214" fill="#b7c3d0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22">to practical AI ideas and clean developer experiences.</text>
+  <g font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="16">
+    <rect x="62" y="267" width="195" height="42" rx="21" fill="#172536" stroke="#29435e" />
+    <text x="159" y="294" text-anchor="middle" fill="#a5d6ff">WEB PRODUCTS</text>
+    <rect x="271" y="267" width="126" height="42" rx="21" fill="#172536" stroke="#29435e" />
+    <text x="334" y="294" text-anchor="middle" fill="#a5d6ff">AI IDEAS</text>
+    <rect x="411" y="267" width="108" height="42" rx="21" fill="#172536" stroke="#29435e" />
+    <text x="465" y="294" text-anchor="middle" fill="#a5d6ff">APIs</text>
+  </g>
+  <path d="M62 344H1138" stroke="#263342" stroke-width="1" />
+  <text x="62" y="371" fill="#8b949e" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">build</text>
+  <text x="109" y="371" fill="#536273" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">→</text>
+  <text x="132" y="371" fill="#8b949e" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">debug</text>
+  <text x="190" y="371" fill="#536273" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">→</text>
+  <text x="214" y="371" fill="#8b949e" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">learn</text>
+  <text x="272" y="371" fill="#536273" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">→</text>
+  <text x="296" y="371" fill="#79c0ff" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="15">ship</text>
+</svg>
