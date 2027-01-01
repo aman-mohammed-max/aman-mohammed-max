@@ -141,9 +141,23 @@ def hero(theme: str, mode: str) -> str:
     support_scale = min(1.0, (width - 2 * pad) / support_width)
     support_x = (width - support_width * support_scale) / 2
     support_paths = glyph_paths(mono, HERO_SUPPORT, support_size, support_x, support_y, scale_x=support_scale)
-    content = f'<g fill="{colors["text"]}">{"".join(title_paths)}</g><g fill="{colors["accent"]}">{support_paths}</g>'
+    cursor_width = max(6, round(support_size * 0.56))
+    cursor_height = max(10, round(support_size * 0.78))
+    cursor_x = support_x + support_width * support_scale + max(4, round(support_size * 0.3))
+    cursor_y = support_y - cursor_height + max(1, round(support_size * 0.08))
+    cursor = (
+        f'<rect class="terminal-cursor" x="{cursor_x:.2f}" y="{cursor_y:.2f}" '
+        f'width="{cursor_width}" height="{cursor_height}" fill="{colors["accent"]}"/>'
+    )
+    motion = (
+        '<style>@keyframes terminal-cursor-blink{50%{opacity:0}}'
+        '.terminal-cursor{animation:terminal-cursor-blink 1s steps(1,end) infinite}'
+        '@media(prefers-reduced-motion:reduce){.terminal-cursor{animation:none;opacity:1}}'
+        '</style>'
+    )
+    content = f'{motion}<g fill="{colors["text"]}">{"".join(title_paths)}</g><g fill="{colors["accent"]}">{support_paths}</g>{cursor}'
     return svg(width, height, "Always curious. Here to build.",
-               "Always curious. Here to build. TypeScript and REST APIs.", content)
+               "Always curious. Here to build. TypeScript and REST APIs, followed by a blinking terminal cursor.", content)
 
 
 def about(theme: str, mode: str) -> str:
