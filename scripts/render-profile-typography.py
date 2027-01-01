@@ -236,8 +236,8 @@ def button_link(label: str, href: str) -> str:
 
 def build_readme() -> str:
     parts = ['<p align="center"><img src="./profile-banner.svg" alt="Illustrated developer workspace" width="100%"/></p>']
-    parts.append(picture("profile-hero", "Always curious. Here to build. TypeScript and REST APIs."))
-    parts.append(picture("profile-about", ABOUT))
+    parts.append(picture("profile-hero-static", "Always curious. Here to build. TypeScript and REST APIs."))
+    parts.append(picture("profile-about-cursor", ABOUT))
     links = [button_link(label, href) for label, href, _, _, _ in CONTACTS]
     parts.append('<p align="center">' + "\n".join(links) + "</p>")
     return "\n\n".join(parts) + "\n"
@@ -248,8 +248,8 @@ def render() -> None:
         for mode in VIEWPORTS:
             stem = VIEWPORTS[mode]["stem"]
             suffix = "-dark" if theme == "dark" else ""
-            (ROOT / f"profile-hero{stem}{suffix}.svg").write_text(hero(theme, mode))
-            (ROOT / f"profile-about{stem}{suffix}.svg").write_text(about(theme, mode))
+            (ROOT / f"profile-hero-static{stem}{suffix}.svg").write_text(hero(theme, mode))
+            (ROOT / f"profile-about-cursor{stem}{suffix}.svg").write_text(about(theme, mode))
 
     for label, _href, width, light_brand, dark_brand in CONTACTS:
         icon_viewbox, icon_path = contact_icon(label)
@@ -265,6 +265,12 @@ def render() -> None:
         "profile-stack*.svg", "profile-contact-heading*.svg", "profile-closing*.svg",
         "profile-build*.svg", "profile-wordmark*.svg", "profile-linefont-specimen*.svg",
         "profile-approach*.svg",
+        "profile-hero.svg", "profile-hero-dark.svg", "profile-hero-tablet.svg",
+        "profile-hero-tablet-dark.svg", "profile-hero-mobile.svg", "profile-hero-mobile-dark.svg",
+        "profile-hero-narrow.svg", "profile-hero-narrow-dark.svg",
+        "profile-about.svg", "profile-about-dark.svg", "profile-about-tablet.svg",
+        "profile-about-tablet-dark.svg", "profile-about-mobile.svg", "profile-about-mobile-dark.svg",
+        "profile-about-narrow.svg", "profile-about-narrow-dark.svg",
     )
     for pattern in obsolete:
         for old in ROOT.glob(pattern):
