@@ -17,7 +17,6 @@ from fontTools.varLib.instancer import instantiateVariableFont
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "fonts"
 ICONS = ROOT / "tech-icons"
-PROJECT_ART = ROOT / "profile-projects"
 
 THEMES = {
     "light": {
@@ -276,78 +275,6 @@ def stack_grid(theme: str, mode: str) -> str:
     return svg(width, height, "Stack", full_alt, "\n".join(parts))
 
 
-PROJECTS = [
-    {
-        "slug": "aihat",
-        "title": "AI HAT",
-        "status": "BETA",
-        "copy": "Cross-platform AI chat with services or local models, voice, images, web search, files, and tools.",
-        "href": "https://github.com/aman-mohammed-max/aihat",
-        "alt": "AI Hat, beta: cross-platform AI chat with services or local models, voice, images, web search, files, and tools.",
-    },
-    {
-        "slug": "aihat-cli",
-        "title": "AI HAT CLI",
-        "status": "TERMINAL",
-        "copy": "Bring your own AI model and chat in a full-screen terminal app.",
-        "href": "https://github.com/aman-mohammed-max/aihat-cli",
-        "alt": "AI Hat CLI: chat with your AI models in a full-screen terminal app.",
-    },
-    {
-        "slug": "image-fixer",
-        "title": "IMAGE FIXER",
-        "status": "IMAGE REPAIR",
-        "copy": "Select an area with a brush or polygon. AI repairs it; source pixels outside the mask stay unchanged.",
-        "href": "https://github.com/aman-mohammed-max/imagefly",
-        "alt": "Image Fixer: select an image area with a brush or polygon and repair it with AI while preserving source pixels outside the mask.",
-    },
-    {
-        "slug": "unicon",
-        "title": "UNICON",
-        "status": "EARLY ALPHA",
-        "copy": "Create, refine, export, and back up custom Android app icon packs.",
-        "href": "https://github.com/aman-mohammed-max/unicon",
-        "alt": "Unicon, early alpha: create, refine, export, and back up custom Android app icon packs.",
-    },
-]
-
-
-def project_card(theme: str, mode: str, index: int) -> str:
-    color = THEMES[theme]
-    project = PROJECTS[index]
-    specs = {
-        "desktop": (438, 202, 16, 12, 16, 16, 30, 56, 84),
-        "tablet": (292, 210, 15, 12, 14, 14, 28, 52, 80),
-        "mobile": (344, 204, 14, 12, 12, 12, 27, 50, 76),
-        "narrow": (272, 226, 12, 12, 10, 10, 24, 46, 70),
-    }
-    width, height, copy_size, status_size, pad, line_step, title_y, status_y, copy_y = specs[mode]
-    mono = font("DMMono-Regular.ttf")
-    parts = [
-        f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="8" '
-        f'fill="{color["card"]}" stroke="{color["border"]}"/>'
-    ]
-    parts.append(text_group(mono, project["title"], copy_size, pad, title_y, color["text"], width - pad * 2))
-    parts.append(text_group(mono, project["status"], status_size, pad, status_y, color["accent"], width - pad * 2))
-    copy_rows = wrap(mono, project["copy"], copy_size, width - pad * 2)
-    max_copy_y = height - 12
-    last_copy_baseline = copy_y + (len(copy_rows) - 1) * line_step
-    if last_copy_baseline > max_copy_y:
-        raise ValueError(f"Project card overflows ({mode}): {project['slug']} needs {len(copy_rows)} lines")
-    parts.append(
-        text_group(
-            mono,
-            "\n".join(copy_rows),
-            copy_size,
-            pad,
-            copy_y,
-            color["muted"],
-            line_step=line_step,
-        )
-    )
-    return svg(width, height, project["title"], project["alt"], "\n".join(parts))
-
-
 def heading(theme: str, label: str, mode: str) -> str:
     color = THEMES[theme]
     specs = {
@@ -436,8 +363,6 @@ def filename(prefix: str, mode: str, theme: str, extension: str = ".svg") -> str
 
 
 def render_assets() -> None:
-    PROJECT_ART.mkdir(exist_ok=True)
-    # Project-card sizing uses the same breakpoint names as all other assets.
     for theme in THEMES:
         for mode, config in VIEWPORTS.items():
             stem = config["stem"]
@@ -448,9 +373,6 @@ def render_assets() -> None:
             (ROOT / f"profile-contact-heading{stem}{suffix}.svg").write_text(heading(theme, "CONTACT", mode))
             (ROOT / f"profile-closing{stem}{suffix}.svg").write_text(closing(theme, mode))
             (ROOT / f"profile-build{stem}{suffix}.svg").write_text(build_art(theme, mode))
-            for index, project in enumerate(PROJECTS):
-                (PROJECT_ART / filename(project["slug"], mode, theme)).write_text(project_card(theme, mode, index))
-
     # The current tracked contact SVGs are the baseline icon sources. Keep their
     # geometry, and regenerate their light/dark palette and DM Mono labels.
     for source in sorted((ROOT / "contact-buttons").glob("*.svg")):
@@ -512,14 +434,6 @@ def readme() -> str:
         "profile-stack",
         "STACK. CORE: JavaScript · TypeScript · MERN · Linux. BACKEND / RUNTIMES: Node.js · Express · Hono · Bun · Deno · REST APIs. WEB / PRODUCT: React · Astro · Next.js · Tailwind · HTML / CSS · Vite. MOBILE / DATA: React Native · Expo · MongoDB · SQL · Recharts. TOOLS / EXPLORING: Figma · Git / GitHub · Cloudflare · Go · Rust · AI agents · IoT.",
     ))
-    cards = []
-    for project in PROJECTS:
-        cards.append(
-            f'<p><a href="{project["href"]}">\n'
-            f'{responsive_picture(project["slug"], project["alt"], "profile-projects", width=False)}\n'
-            "</a></p>"
-        )
-    parts.append("\n".join(cards))
     parts.append("<h2 align=\"center\">" + responsive_picture("profile-contact-heading", "CONTACT", width=False) + "</h2>")
     contacts = (
         ("Portfolio", "https://amanm.space"),
@@ -535,7 +449,6 @@ def readme() -> str:
 
 
 def generate() -> None:
-    PROJECT_ART.mkdir(exist_ok=True)
     render_assets()
     (ROOT / "README.md").write_text(readme())
 
