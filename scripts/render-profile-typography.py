@@ -427,7 +427,7 @@ def button_link(label: str, href: str) -> str:
 
 
 def readme() -> str:
-    parts = ['<img src="./profile-banner.svg" alt="Illustrated developer workspace" width="100%" />']
+    parts = ['<p align="center"><img src="./profile-banner.svg" alt="Illustrated developer workspace" width="100%" /></p>']
     parts.append(responsive_picture("profile-hero", "AI Tools. Open-source apps. Chat, image repair, and Android icons. TypeScript, Rust, and Kotlin."))
     parts.append("<h2 align=\"center\">" + responsive_picture("profile-stack-heading", "STACK", width=False) + "</h2>")
     parts.append(responsive_picture(

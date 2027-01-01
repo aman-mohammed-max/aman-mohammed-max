@@ -1,4 +1,4 @@
-<img src="./profile-banner.svg" alt="Illustrated developer workspace" width="100%" />
+<p align="center"><img src="./profile-banner.svg" alt="Illustrated developer workspace" width="100%" /></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 360px)" srcset="./profile-hero-narrow-dark.svg" />
